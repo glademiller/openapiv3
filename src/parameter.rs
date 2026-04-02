@@ -200,6 +200,10 @@ pub enum PathStyle {
     Label,
     /// Simple style parameters defined by RFC6570.
     Simple,
+    /// Form style parameters defined by [RFC6570] Section 3.2.8. This option
+    /// replaces collectionFormat with a csv (when explode is false) or multi
+    /// (when explode is true) value from OpenAPI 2.0.
+    Form,
 }
 
 impl Default for PathStyle {
